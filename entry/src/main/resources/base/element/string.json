@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "云犀天气"
+    },
+    {
+      "name": "module_desc",
+      "value": "精准实时的天气服务应用"
+    },
+    {
+      "name": "perm_internet_reason",
+      "value": "用于获取天气数据和空气质量信息"
+    },
+    {
+      "name": "perm_location_reason",
+      "value": "用于自动定位您的当前位置，提供本地天气预报"
+    },
+    {
+      "name": "perm_approx_location_reason",
+      "value": "在无法获取精确位置时，使用城市级定位提供天气服务"
+    },
+    {
+      "name": "privacy_url",
+      "value": "https://yunxi.dev/privacy-policy" // 必须可访问
+    }
+  ]
+}
